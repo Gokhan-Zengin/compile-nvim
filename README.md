@@ -1,7 +1,7 @@
  compile.nvim
 
 Run a shell command asynchronously and send its output to the quickfix list.
-Simple implementation of Emacs Compile Command in nvim
+A simple Emacs-like :compile for Neovim
 
 Developed with Claude Sonnet 5.5
 
